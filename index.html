@@ -176,7 +176,7 @@ footer{margin-top:50px;color:var(--ink-3);font-size:12px;font-family:var(--mono)
   <h2>3 · Offices</h2>
   <p class="lead">Abu Dhabi Grade A floors, run as serviced offices. Sky Tower has the deepest history (40 commits since May); Radiant Square, Leaf Tower and Al Maryah were added in September as the pipeline widened. Twenty pages across five repos.</p>
   <h3 id="off-sky">3a · Sky Tower, Al Reem Island</h3>
-  <div class="note">Three generations coexist. <b>July 2026</b>: 48M purchase, 4-year levered model (index, dashboard, investor model v5). <b>August</b>: IC deck at 35M all-equity, 5-year. <b>September</b>: head-lease alternative (v4); on 30 Sep the tenanted model v6 was replaced by the vacant-floor model v7 at 48M (EN + RU). <b>October</b>: new 750 + 315 sqm direct head lease at 2,000/sqm (9 Oct).</div>
+  <div class="note">Three generations coexist. <b>July 2026</b>: 48M purchase, 4-year levered model (index, dashboard, investor model v5). <b>August</b>: IC deck at 35M all-equity, 5-year. <b>September</b>: head-lease alternative (v4); on 30 Sep the tenanted model v6 was replaced by the vacant-floor model v7 at 48M (EN + RU). <b>October</b>: new 750 + 315 sqm direct head lease at 2,000/sqm (9 Oct). <b>November</b>: Floor 38 back on the table with leases renewed into 2027; tenanted acquisition at 42M with a sell-vacant route (26 Nov).</div>
   <div class="grid" data-group="off-sky"></div>
   <h3 id="off-reem">3b · Al Reem Island, other floors</h3>
   <div class="grid" data-group="off-reem"></div>
@@ -342,6 +342,11 @@ const P=[
  note:'Duplicate of al-barari-type-b/index.html, one version behind.',
  advice:'Repoint the hub to al-barari-type-b/ and delete this file.'},
 // ---------- OFFICES: Sky Tower ----------
+{g:'off-sky',asset:'Sky Tower · Floor 38 Tenanted Acquisition at 42M, two routes v1',sector:'Offices',role:'Deal model',repo:'adgm-flex-office',file:'f38-ff70015750e8ebe4.html',first:'2026-11-26',last:'2026-11-26',ver:'Underwriting model v1 · Nov 2026 · office-acquisition standard',vis:'unlisted',size:'1.06 MB',rec:'Keep',
+ desc:'Floor 38 (units 3801-3804, CBRE off-market) bought at 42.0M subject to two leases that CBRE says were renewed into 2027: Tenant A c. 913k/yr to 30 Sep 2027 (+5%), Tenant B c. 700k/yr to 31 Dec 2027 (as is). Route A: collect the 2027 rent and sell vacant on 31 Dec 2027 at 48-52M (slider, base 50M). Route B: phased fit-out as each tenant leaves (zone A Oct 2027, zone B Jan 2028), desks at the 2028 rate 3,360, exits Y3 / Y5 / Y7 / Y10 at 10 / 9 / 9 / 9%. Timeline chart, hold-phase yield, live sensitivity grids incl. price x vacant sale price and works delay.',
+ kpis:[['60.6M','LP equity (B)'],['24.3%','LP IRR B, Y5'],['2.52x','LP multiple B, Y5'],['13.0%','LP IRR A at 50M'],['9.5-16.3%','Route A at 48-52M']],
+ note:'Includes photos. Tenant names anonymised, rents rounded. Excel twin: CRE/Abu Dhabi Sky tower/33M floor/Sky_Tower_Floor38_42M_Tenanted_to_Flex_Model_Nov2026.xlsx (Route B, matches to the dirham). Drive HTML in the same folder. Route B exit implies 6,130/sq ft at Y5 vs 2,087-2,261 vacant.',
+ advice:'Keep. Unlisted: send only to investors weighing Floor 38. Gas declined CBRE on 26 Nov at 46M, so this is the 42M counter case.'},
 {g:'off-sky',asset:'Sky Tower · Vacant Floor Acquisition, model v7 (EN)',sector:'Offices',role:'Deal model',repo:'sky-tower',file:'v-e45a65c980ed3fd2.html',first:'2026-09-30',last:'2026-09-30',ver:'Vacant-floor model v7 · Sep 2026',vis:'unlisted',size:'1.3 MB',rec:'Keep',
  desc:'Full floor bought vacant at 48.0M base (2,087/sq ft), fit-out from completion (Sep 2026), serviced-office trading, sale on a stabilised yield at the 10/10/10/9% cap ladder. Price is a live slider (30-55M). Replaces the tenanted model v6 (m-030dcbfe8d59d5be.html, deleted 30 Sep).',
  kpis:[['67.0M','LP equity'],['30.1%','LP IRR'],['1.63x','LP multiple'],['109.3M','LP distributions'],['1.88 yrs','Payback']],
@@ -492,6 +497,7 @@ const TL=[
 ['2026-11-04','flipping/orange-lake-villas: Orange Lake two-option memorandum live (registered DLD comps, Option One extended to 5,272 sqft).'],
 ['2026-10-13','nas-gardens-g2p6 created: Nad Al Sheba Gardens G+2P+6 development model v2.5 (RU), browser-assembled deploy.'],
 ['2026-11-09','adgm-flex-office: UAE flex report updated to Nov 2026 (C&W UAE Flex Trends 2026, AUH MarketBeat Q3 2026); Drive file renamed _Nov2026; uae-flex-report.html redeployed (12ca459).'],
+['2026-11-26','adgm-flex-office: Sky Tower Floor 38 tenanted acquisition at 42M, two routes (f38-*): sell vacant end-2027 vs convert to serviced offices.'],
 ];
 
 function recClass(r){return r==='Keep'?'b-keep':r==='Update'?'b-update':r==='Your call'?'b-decide':'b-drop'}
